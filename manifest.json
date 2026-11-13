@@ -3,7 +3,7 @@
   "name": "SD Launcher",
   "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": ["tabs:open-url"],
