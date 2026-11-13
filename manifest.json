@@ -3,21 +3,24 @@
   "name": "SD Launcher",
   "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": ["tabs:open-url"],
   "entry": "plugins/main.js",
   "hooks": ["app-started", "sd-launcher:open"],
+  "locales": { "ja": "locales/ja.json", "en": "locales/en.json" },
   "settings": {
     "url": {
       "type": "string",
       "label": "起動URL",
+      "labelKey": "sdLauncher.settings.url.label",
       "default": "http://localhost:7860"
     },
     "tab_title": {
       "type": "string",
       "label": "タブ名",
+      "labelKey": "sdLauncher.settings.tab_title.label",
       "default": "Stable Diffusion"
     }
   },
