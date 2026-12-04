@@ -3,5 +3,5 @@
   "sdLauncher.menuGroup": "Tools",
   "sdLauncher.settings.url.label": "Launch URL",
   "sdLauncher.settings.tab_title.label": "Tab name",
-  "sdLauncher.manifest.description": "Opens tools running on localhost (such as Stable Diffusion WebUI) in a tab."
+  "sdLauncher.manifest.description": "Opens tools running on this PC, such as Stable Diffusion WebUI, in a WhiteCanvas tab."
 }

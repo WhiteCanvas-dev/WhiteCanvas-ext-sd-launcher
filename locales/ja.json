@@ -3,5 +3,5 @@
   "sdLauncher.menuGroup": "ツール",
   "sdLauncher.settings.url.label": "起動URL",
   "sdLauncher.settings.tab_title.label": "タブ名",
-  "sdLauncher.manifest.description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く"
+  "sdLauncher.manifest.description": "この PC で動いているツール（Stable Diffusion WebUI など）を、WhiteCanvas のタブの中で開きます。"
 }

@@ -1,10 +1,10 @@
 {
   "id": "sd-launcher",
   "name": "SD Launcher",
-  "description": "localhost で起動しているツール（Stable Diffusion WebUI 等）をタブ内に開く",
+  "description": "この PC で動いているツール（Stable Diffusion WebUI など）を、WhiteCanvas のタブの中で開きます。",
   "descriptionKey": "sdLauncher.manifest.description",
   "author": "WhiteCanvas Dev",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "minAppVersion": "0.1.0",
   "type": "plugin",
   "permissions": ["tabs:open-url"],
